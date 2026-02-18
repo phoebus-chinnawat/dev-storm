@@ -1,0 +1,5 @@
+{
+  "name": "DevStorm SWOT Game",
+  "description": "A moderator-led brainstorming game for development teams to solve scenarios using SWOT (Strength, Weakness, Opportunity, Target) analysis, followed by a sudden Threat phase.",
+  "requestFramePermissions": []
+}
